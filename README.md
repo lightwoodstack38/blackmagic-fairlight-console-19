@@ -66,3 +66,4 @@ Master renders support WAV, AIFF, and FLAC, with sample rate and bit depth set i
 Blackmagic Fairlight Console 19 is a product of Blackmagic Design. All trademarks are the property of their respective owners. This page is an independent quick-start reference and is not affiliated with Blackmagic Design.
 
 <!-- m:627eb2dfb7 -->
+
